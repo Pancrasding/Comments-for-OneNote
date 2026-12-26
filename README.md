@@ -75,6 +75,10 @@ msbuild OneMore\OneMore.csproj /t:Build /p:Configuration=Debug /p:Platform=x64
 
 Implementation: [`CommentFeature.cs`](OneMore/Commands/Comments/CommentFeature.cs). Tests: [`CommentStoreTests.cs`](OneMoreTests/Commands/Comments/CommentStoreTests.cs).
 
+## Related project
+
+For horizontal scrolling with Shift + mouse wheel, see [Shift Scroll for OneNote](https://github.com/Pancrasding/Shift-Scroll-for-OneNote). It installs separately and works without OneMore or AutoHotkey.
+
 ## Upstream, copyright, and license
 
 This repository is derived from [OneMore](https://github.com/stevencohn/OneMore), copyright © Steven M. Cohn and OneMore contributors. The full upstream Git history is retained. See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
@@ -100,3 +104,7 @@ Comments for OneNote 是基于 [OneMore](https://github.com/stevencohn/OneMore) 
 安装方法：下载并完整解压 Release 中的 ZIP，关闭 OneNote，然后双击 **`Install.cmd`**。要卸载并恢复官方 OneMore，双击 **`Uninstall.cmd`**。
 
 当前仅支持 Windows 上的 64 位 OneNote，暂不支持 32 位版本。
+
+### 相关项目
+
+想用 Shift 加鼠标滚轮横向滚动页面？试试 [Shift Scroll for OneNote](https://github.com/Pancrasding/Shift-Scroll-for-OneNote)。可以独立安装，无需 OneMore 或 AutoHotkey。
